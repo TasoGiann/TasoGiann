@@ -12,7 +12,7 @@
 
 I work an alert from the first log line to a written conclusion someone else can act on.
 
-Coming from a customer support background, I now run a home SOC where I ingest Windows Security and Sysmon telemetry into Splunk and build detections against it. Second year of a BSc in Cybersecurity & Networks, studying for **CompTIA Security+ (SY0-701)**, exam December 2026.
+Coming from a customer support background, I now run a home SOC where I ingest Windows Security and Sysmon telemetry into Splunk and build detections against it. Second year of a BSc in Cybersecurity & Networks, studying for **CompTIA Security+ (SY0-701)**.
 
 Everything here is my own lab work, written up in my own words.
 
@@ -31,13 +31,13 @@ Segmented, host-only lab on VirtualBox — a very small SOC I run end to end.
 | Network | Host-only, isolated |
 | Baselines | Processes, listening sockets, SUID binaries, services, Run keys |
 
-Labs are being rebuilt from scratch; publishing starts December 2026, after my Security+ exam."
+Labs are being rebuilt from scratch.
 
 ---
 
 ## What I'm learning right now
 
-**CompTIA Security+ (SY0-701)** — exam December 2026. Threats and attacks, architecture, security operations, governance and risk.
+**CompTIA Security+ (SY0-701)**. Threats and attacks, architecture, security operations, governance and risk.
 
 **Splunk and detection engineering** — writing SPL against my own Sysmon and Windows Security telemetry, and turning alerts into documented cases.
 
@@ -51,7 +51,7 @@ Labs are being rebuilt from scratch; publishing starts December 2026, after my S
 
 | | |
 |---|---|
-| **In progress** | CompTIA Security+ (SY0-701) — exam December 2026 |
+| **In progress** | CompTIA Security+ (SY0-701) |
 | **Certified** | TryHackMe Cyber Security 101 (SEC1) · Google Cybersecurity Professional Certificate |
 | **Degree** | BSc (Hons) Cybersecurity & Networks — Metropolitan College, in partnership with University of East London · second year, ongoing |
 
