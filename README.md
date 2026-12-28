@@ -8,21 +8,13 @@
 <img src="https://img.shields.io/badge/Location-Greece%20%C2%B7%20Remote%20-004080?style=for-the-badge">
 </p>
 
-[Portfolio](https://tasogiann.github.io/) · [100 Days of Cybersecurity](https://github.com/TasoGiann/100-days---Cybersecurity)
+[Portfolio](https://tasogiann.github.io/)
 
 I'm a second-year Cybersecurity & Networks student in Greece with a background in customer support. I'm looking for my first Tier 1 SOC role. In my lab, I investigate login activity and document the evidence behind each conclusion.
 
-## Selected work
+## Public work
 
-| Investigation | What I looked for |
-| --- | --- |
-| [Linux authentication logs](https://github.com/TasoGiann/100-days---Cybersecurity/tree/main/day11) | Which entries in `/var/log/auth.log` show failed SSH logins and the use of elevated privileges? |
-| [SSH monitoring and Fail2Ban](https://github.com/TasoGiann/100-days---Cybersecurity/tree/main/day16) | How do repeated login failures appear in the logs, and how can I check whether Fail2Ban blocked the source? |
-
-## Lab environments
-
-- **Windows event analysis** · I use Splunk to compare successful and failed sign-ins, then check Sysmon for process activity around the same time. [SOC case report format](https://github.com/TasoGiann/soc-analyst-labs)
-- **Digital forensics** · My [DFIR home lab](https://github.com/TasoGiann/dfir-home-lab) documents the VirtualBox network design and the roles of the Parrot OS workstation and Windows target.
+[SOC Analyst Labs](https://github.com/TasoGiann/soc-analyst-labs) · The README outlines my case report format and a planned investigation into failed and successful Windows sign-ins using Splunk and Sysmon.
 
 ## Education and credentials
 
