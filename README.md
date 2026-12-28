@@ -1,5 +1,5 @@
 <h1 align="center">Tasos Giannoulis</h1>
-<p align="center"><b>SOC Analyst (Tier 1)</b> — alert triage · log analysis · incident documentation</p>
+<p align="center"><b>Aspiring SOC Analyst (Tier 1)</b> — alert triage · log analysis · incident documentation</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/tasos-giannoulis/"><img src="https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -8,61 +8,32 @@
 <img src="https://img.shields.io/badge/Location-Greece%20%C2%B7%20Remote%20-004080?style=for-the-badge">
 </p>
 
----
+[Portfolio](https://tasogiann.github.io/) · [100 Days of Cybersecurity](https://github.com/TasoGiann/100-days---Cybersecurity)
 
-I work an alert from the first log line to a written conclusion someone else can act on.
+I'm a second-year Cybersecurity & Networks student in Greece with a background in customer support. I'm looking for my first Tier 1 SOC role. In my lab, I investigate login activity and document the evidence behind each conclusion.
 
-Coming from a customer support background, I now run a home SOC where I ingest Windows Security and Sysmon telemetry into Splunk and build detections against it. Second year of a BSc in Cybersecurity & Networks, studying for **CompTIA Security+ (SY0-701)**.
+## Selected work
 
-Everything here is my own lab work, written up in my own words.
+| Investigation | What I looked for |
+| --- | --- |
+| [Linux authentication logs](https://github.com/TasoGiann/100-days---Cybersecurity/tree/main/day11) | Which entries in `/var/log/auth.log` show failed SSH logins and the use of elevated privileges? |
+| [SSH monitoring and Fail2Ban](https://github.com/TasoGiann/100-days---Cybersecurity/tree/main/day16) | How do repeated login failures appear in the logs, and how can I check whether Fail2Ban blocked the source? |
 
----
+## Lab environments
 
-## SOC Lab
+- **Windows event analysis** · I use Splunk to compare successful and failed sign-ins, then check Sysmon for process activity around the same time. [SOC case report format](https://github.com/TasoGiann/soc-analyst-labs)
+- **Digital forensics** · My [DFIR home lab](https://github.com/TasoGiann/dfir-home-lab) documents the VirtualBox network design and the roles of the Parrot OS workstation and Windows target.
 
-Segmented, host-only lab on VirtualBox — a very small SOC I run end to end.
+## Education and credentials
 
-| Component | Setup |
-|---|---|
-| SIEM | Splunk — Windows Security and Sysmon logs into a dedicated index |
-| Windows target | Windows 11 — Sysmon, PowerShell script-block logging, process auditing |
-| Linux target | Ubuntu Server |
-| Analyst workstation | Parrot OS |
-| Network | Host-only, isolated |
-| Baselines | Processes, listening sockets, SUID binaries, services, Run keys |
+| Status | Programme |
+| --- | --- |
+| Studying | BSc (Hons) Cybersecurity & Networks, Metropolitan College in partnership with the University of East London |
+| Preparing for | CompTIA Security+ |
+| Completed | Google Cybersecurity Professional Certificate · TryHackMe Cyber Security 101 (SEC1) |
 
-Labs are being rebuilt from scratch.
+## Contact
 
----
+Open to Tier 1 SOC and security analyst roles across the EU, including remote, hybrid and on-site positions. Open to relocation.
 
-## What I'm learning right now
-
-**CompTIA Security+ (SY0-701)**. Threats and attacks, architecture, security operations, governance and risk.
-
-**Splunk and detection engineering** — writing SPL against my own Sysmon and Windows Security telemetry, and turning alerts into documented cases.
-
-**Windows event analysis** — logon and process-creation events (4624, 4625, 4688, 7045, 1102), registry persistence, PowerShell for triage.
-
-**Network traffic analysis** — Wireshark and tcpdump, PCAP investigation, TCP/IP, DNS, HTTP/S.
-
----
-
-## Certifications & Education
-
-| | |
-|---|---|
-| **In progress** | CompTIA Security+ (SY0-701) |
-| **Certified** | TryHackMe Cyber Security 101 (SEC1) · Google Cybersecurity Professional Certificate |
-| **Degree** | BSc (Hons) Cybersecurity & Networks — Metropolitan College, in partnership with University of East London · second year, ongoing |
-
----
-
-## Open to
-
-**SOC Analyst (Tier 1)** · Security Analyst · Blue team roles across the EU — remote, hybrid or on-site. Open to relocation.
-
-📧 tasos.giannoulis@proton.me · 💼 [LinkedIn](https://www.linkedin.com/in/tasos-giannoulis/)
-
----
-
-<sub>Everything in my repositories is original work, done in my own lab, written in my own words. I use AI as a tutor and sparring partner — never as a ghostwriter for anything that gets published.</sub>
+[tasos.giannoulis@proton.me](mailto:tasos.giannoulis@proton.me) · [LinkedIn](https://www.linkedin.com/in/tasos-giannoulis/)
